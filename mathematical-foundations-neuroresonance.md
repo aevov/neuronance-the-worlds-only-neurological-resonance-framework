@@ -267,18 +267,6 @@ $$
 
 **Proof:** When $\Sigma = 1.0$, all oscillators are phase-locked. The system is in a coherent state with no internal dissipation. Therefore, $\sigma_{coupling} = 0$. $\blacksquare$
 
-### 5.5 Harvest Primitive
-
-The **harvest primitive** (one of the 12 lattice instructions) captures energy from ambient resonance:
-
-$$
-E_{harvest} = \int_0^T K R(t) \, dt
-$$
-
-where $R(t)$ is the order parameter at time $t$.
-
-**Interpretation:** The harvested energy is proportional to the coherence $R$. When $R = 1$ (perfect coherence), energy harvesting is maximized.
-
 ---
 
 ## 6. Mirror Constant M: Formal Definition

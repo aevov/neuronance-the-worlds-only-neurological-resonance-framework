@@ -325,10 +325,8 @@ Wave 4 is not theoretical. It is implemented in production Senton devices:
 
 | Device | Wave 4 Components |
 |--------|------------------|
-| **Senton Phone** | RSU (accelerometer, gyro, proximity), Genesis loop (100-1000 ticks/sec), Nara Engine |
-| **Senton Tab** | Same as Phone + larger display for resonance visualization, 500-2000 ticks/sec |
-| **NVMe Lattice Unit** | Enterprise-grade lattice substrate, 100+ virtual nodes, X1G mesh connectivity |
-| **Compute Stick** | Bootable Wave 4 runtime, transparent enclosure, lattice node in cluster |
+| **Senton Phone** | RSU (accelerometer, gyro, proximity), Genesis loop (perpetual, on-device), Nara Engine |
+| **Senton Tab** | Same as Phone + larger display for resonance visualization |
 
 These devices achieve Sigma=1.0 bidirectional coherence. Not 69%. Not 80%. Perfect. Because they are not classifying — they are resonating.
 

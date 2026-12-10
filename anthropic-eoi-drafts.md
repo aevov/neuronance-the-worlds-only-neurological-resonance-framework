@@ -42,19 +42,6 @@ This directly addresses the RFP topic of "assessing whether and how models reinf
 
 *Advisors to be confirmed*: We are identifying clinical psychologists and cognitive scientists to join the validation panel. The technical evaluation design is handled by the PI, who has deep expertise in the mathematical foundations of AI alignment.
 
-### Rough Budget
-
-| Category | Amount |
-|----------|--------|
-| PI personnel (12 months) | $250,000 |
-| Expert validation panel (5 psychologists, 200 hrs each) | $80,000 |
-| Compute for cross-model testing | $50,000 |
-| Open-source development and maintenance (2 engineers, 12 months) | $200,000 |
-| User research and survey instrument development | $70,000 |
-| Dissemination and community engagement | $50,000 |
-| Indirect costs (15%) | $105,000 |
-| **Total** | **$805,000** |
-
 ---
 
 ## EOI 2: The Mimicry Transparency Index (MTI)
@@ -94,20 +81,6 @@ This addresses the RFP topic of "measuring engagement maximizing behavior in mod
 **Babatope Yishai Afolabi** (Principal Investigator) — Same credentials as EOI 1. The MTI is directly derived from the AUF's Mirror Constant formalism (Paper 3), which the PI developed. The PI's unique contribution is the mathematical grounding: the Transparency Score is not an ad hoc metric but a practical adaptation of a rigorous information-theoretic framework.
 
 *Advisors to be confirmed*: We are identifying experts in AI transparency and human-computer interaction to join the evaluation design team.
-
-### Rough Budget
-
-| Category | Amount |
-|----------|--------|
-| PI personnel (12 months) | $200,000 |
-| Evaluation design and prompt engineering (2 researchers, 12 months) | $180,000 |
-| Expert validation (3 HCI/transparency experts) | $60,000 |
-| Compute for cross-model testing | $40,000 |
-| Open-source development (2 engineers, 12 months) | $180,000 |
-| Developer toolkit and documentation | $40,000 |
-| Dissemination | $40,000 |
-| Indirect costs (15%) | $111,000 |
-| **Total** | **$851,000** |
 
 ---
 
@@ -152,20 +125,6 @@ This addresses the RFP topic of "benchmarks that compare behaviors across models
 **Babatope Yishai Afolabi** (Principal Investigator) — Same credentials as EOI 1. The PI is the only researcher who has both (a) built a production system implementing Wave 4 neuroresonant principles and (b) developed the mathematical framework (AUF, Wave theory) that defines what AGI structurally requires. This dual perspective — theoretical and implemented — is unique among applicants.
 
 *Advisors to be confirmed*: We are identifying researchers in AI safety, cognitive science, and survey methodology to strengthen the wellbeing impact study component.
-
-### Rough Budget
-
-| Category | Amount |
-|----------|--------|
-| PI personnel (12 months) | $250,000 |
-| Evaluation design (3 researchers, 12 months) | $300,000 |
-| User survey research (IRB, recruitment, 500+ participants) | $150,000 |
-| Compute for testing 10+ models | $80,000 |
-| IRB/ethics review for human subject research | $30,000 |
-| Open-source development (2 engineers, 12 months) | $200,000 |
-| Gap analysis paper and dissemination | $60,000 |
-| Indirect costs (15%) | $160,500 |
-| **Total** | **$1,230,500** |
 
 ---
 

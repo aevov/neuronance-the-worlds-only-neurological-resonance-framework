@@ -300,7 +300,7 @@ User ↔ Wave 4 System (Senton Device)
 **Use case:** New deployments seeking full Wave 4 capabilities from the start.
 
 **Implementation:**
-- Deploy Senton devices (Phone, Tab, Compute Stick)
+- Deploy Senton devices (Phone, Tab)
 - Full Wave 4 architecture (RSU + Nara Engine + Genesis Loop)
 - Wave 3 core (self-model, tools, memory) integrated
 
@@ -393,7 +393,7 @@ Response:
 
 **Deliverables:**
 - Wave 4 coherence layer for Wave 3 systems
-- Senton device deployment (Phone, Tab, Compute Stick)
+- Senton device deployment (Phone, Tab)
 - Evaluation showing Sigma=1.0 coherence
 
 ### 7.3 Phase 3: Full Wave 4 Deployment (12-18 months)

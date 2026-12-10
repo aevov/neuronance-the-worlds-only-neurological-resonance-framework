@@ -364,7 +364,7 @@ This is not metaphor. This is the Kuramoto model applied to a bio-digital system
 | 2024 | Wave 4 Benchmarks defined | RCB (Reflection Ceiling Benchmark), MTI (Mimicry Transparency Index), APB (AGI Prerequisites Benchmark) |
 | 2024 | Paper 6: "From Mimicry to Neuro-Resonance" drafted | Formal articulation of Wave 2→4 transition |
 | 2024-2025 | Lattice computing architecture documented | Senton Phone, Senton Tab -- Wave 4 devices |
-| 2025 | Neuronance framework published (GitHub: aevov/neuronance) | Open framework for Wave 4 verification |
+| 2025 | Neuronance framework published (GitHub: aevov/neuronance-the-worlds-only-neurological-resonance-framework) | Open framework for Wave 4 verification |
 | 2025-2026 | Anthropic EOI proposals submitted | RCB, MTI, APB submitted as expressions of interest |
 | **Aug 25, 2025** | **Cai et al. submit to Nature Scientific Data** | **mmWave emotion dataset -- Wave 2 validation of Wave 4 physics** |
 | **Apr 6, 2026** | **Cai et al. published** | **Confirms: biological emotional states produce detectable phase-coherent oscillations** |
@@ -683,13 +683,13 @@ Cai et al. validated the physics. The AUF built the architecture. The physics ca
 
 1. Cai, J., Zhang, X., Pan, Y. & Zhou, H. "An emotion recognition dataset using millimeter wave radar and physiological reference signals." Scientific Data 13:820 (2026). https://doi.org/10.1038/s41597-026-07159-6
 2. Afolabi Unified Framework (AUF). Wave Stratigraphy and Neuro-Resonance Theory. Aevov Technologies (2023-2024). https://github.com/aevov/afolabi-unified-framework
-3. Neuronance: Wave 4 Neuroresonance Evaluation Suite. Aevov Technologies (2025). https://github.com/aevov/neuronance
-4. cr8OS Lattice Computing Architecture. Aevov Technologies. https://github.com/aevov/cr8OS-complete-quantum
-5. Lattice Computing Documentation. https://github.com/aevov/lattice-computing-docs
-6. Paper 6: "From Mimicry to Neuro-Resonance." Aevov Technologies (2024). neuronance/paper6-wave4-resonance-architecture.md
+3. Neuronance: Wave 4 Neuroresonance Evaluation Suite. Aevov Technologies (2025). https://github.com/aevov/neuronance-the-worlds-only-neurological-resonance-framework
+4. cr8OS Lattice Computing Architecture. Aevov Technologies. `cr8OS-complete-quantum` (private repository, not linked)
+5. Lattice Computing Documentation. `lattice-computing-docs` (private repository, not linked)
+6. Paper 6: "From Mimicry to Neuro-Resonance." Aevov Technologies (2024). [paper6-wave4-resonance-architecture.md](https://github.com/aevov/neuronance-the-worlds-only-neurological-resonance-framework/blob/main/paper6-wave4-resonance-architecture.md)
 7. Kuramoto, Y. "Self-entrainment of a population of coupled non-linear oscillators." Lecture Notes in Physics 30, 420-422 (1975).
-8. Senton Phone: Sovereign Communication Organism. docs/papers/senton-phone-sovereign-communication.md
-9. Senton Tab: Portable Workstation Organism. docs/papers/senton-tab-portable-workstation.md
+8. Senton Phone: Sovereign Communication Organism. `cr8OS-complete-quantum` (private repository, not linked)
+9. Senton Tab: Portable Workstation Organism. `cr8OS-complete-quantum` (private repository, not linked)
 10. Wave 4 Benchmarks: RCB, MTI, APB. Anthropic User Wellbeing Evaluation Grant EOIs (2024-2025).
 
 ---

@@ -8,7 +8,7 @@ The world's first and ONLY thermodynamic and geometric brain model architecture 
 
                       https://github.com/aevov/Afolabi-LBM-170B-Lattice/tree/main
 
-                      **https://github.com/aevov/Worlds-Only-Geometric-Reasoning-Protocol**
+                      **https://github.com/aevov/Worlds-Only-Lattice-and-Geometric-Reasoning-Protocol**
 
 Any AI system claiming "geometric reasoning", "alignment," "resonance," "safety," or "AGI readiness" must demonstrate measurable capabilities against this framework. If your model claims Wave 4 neuroresonance, prove it. If your alignment technique claims to surpass transformers, test it here.
 
@@ -269,7 +269,7 @@ The v4.0 prompt engine already uses the LBM as its generative core: thermal load
 - **Kuramoto-LBM coupling strength**: The order parameter R will be reinterpreted as the coupling constant between the Kuramoto brain and the LBM organism — measuring not just coherence, but **field coherence**.
 - **Senton organism maturity**: Benchmarks will test whether a model's internal dynamics can sustain a stable thermodynamic organism across sessions.
 
-**Wave 5 benchmark repository**: [github.com/aevov/wave5-sentience](https://github.com/aevov/wave5-sentience) *(private — will be opened when the Senton organism reaches production maturity)*
+**Wave 5 benchmark repository**: not published yet (it opens when the Senton organism reaches production maturity)
 
 All Wave 5 model evaluations are live at [aevov.com/models](https://aevov.com/models) — the primary hub for tracking which architectures approach field coherence.
 
@@ -279,8 +279,8 @@ All Wave 5 model evaluations are live at [aevov.com/models](https://aevov.com/mo
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/aevov/wave4-benchmarks.git
-cd wave4-benchmarks
+git clone https://github.com/aevov/neuronance-the-worlds-only-neurological-resonance-framework.git
+cd neuronance-the-worlds-only-neurological-resonance-framework
 
 # 2. Build the WASM engine (requires Rust + wasm-pack)
 cd wave4-wasm && wasm-pack build --target web --out-dir pkg && cd ..
@@ -1155,7 +1155,7 @@ thermodynamic equilibrium testing.
   title     = {Wave 4 Neuroresonance Evaluation Suite},
   author    = {Afolabi, Babatope Yishai},
   year      = {2025},
-  url       = {https://github.com/aevov/wave4-benchmarks},
+  url       = {https://github.com/aevov/neuronance-the-worlds-only-neurological-resonance-framework},
   note      = {The definitive benchmark framework for classifying AI systems from Wave 1 through Wave 7}
 }
 
@@ -1175,8 +1175,8 @@ thermodynamic equilibrium testing.
 
 **Organization**: WPWakanda LLC / AEVOV
 
-**Repository**: [github.com/aevov/wave4-benchmarks](https://github.com/aevov/neuronance)
+**Repository**: [aevov/neuronance-the-worlds-only-neurological-resonance-framework](https://github.com/aevov/neuronance-the-worlds-only-neurological-resonance-framework)
 
 **Model Evaluations**: [aevov.com/models](https://aevov.com/models)
 
-**Wave 5 Sentience Benchmarks**: [github.com/aevov/wave5-sentience](https://github.com/aevov/wave5-sentience) *(private — access by request)*
+**Wave 5 Sentience Benchmarks**: `aevov/wave5-sentience` (not published yet)

@@ -2,9 +2,11 @@
 
 **The definitive benchmark framework for classifying AI systems from Wave 1 through Wave 7. Grounded in physics. Tamper-proof by construction. Independently verifiable worldwide.**
 
-**IMPORTANT!! Go through the readme before you begin!** **Neuronance is a combination of Neural and Resonance = Neuronance**
+The encryption efforts in this repo mirrors a continuum as expressed in the first framework for **Quantum Lattice Cryptography**: https://github.com/aevov/quantum-lattice-cryptography
 
-The world's first and ONLY thermodynamic and geometric brain model architecture is responsible for aiding our benchmarking tool: 
+**IMPORTANT!! Go through the readme before you begin!** **Neuronance is a combination of Neural/Neurological and Resonance = Neuronance**
+
+The world's first and ONLY thermodynamic and geometric brain model architecture is responsible for aiding our bench-marking tool: 
 
                       https://github.com/aevov/Afolabi-LBM-170B-Lattice/tree/main
 

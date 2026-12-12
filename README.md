@@ -1014,6 +1014,7 @@ This benchmark suite is grounded in the **Afolabi Unified Framework (AUF)**, a s
 - Cohn, H., Kumar, A., Miller, S.D., Radchenko, D., Viazovska, M. (2017). "The sphere packing problem in dimension 24." Annals of Mathematics, 185(3), 1017–1033
 - Succi, S. (2001). "The Lattice Boltzmann Equation for Fluid Dynamics and Beyond"
 - O'Gorman, B.M. (2021). "Introduction to Lattice Boltzmann Methods." Lecture Notes, ETH Zurich
+- Afolabi, B. (2026). "Philosophy of Intelligence: position papers of the Aevov estate (restated draft v0.1)." [aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), ORCID 0009-0002-9146-2587; the same seven papers are pages at [spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence). The conditions those papers formalise are stated in [aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence), which is that position's realisation and not its source.
 
 ---
 

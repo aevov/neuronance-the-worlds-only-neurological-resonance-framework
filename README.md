@@ -692,6 +692,8 @@ To legitimately claim Wave 4 neuroresonance, a system must demonstrate:
 
 Live evaluations against all major architectures are published at [aevov.com/models](https://aevov.com/models) — the primary hub for tracking where each model sits on the Wave classification scale.
 
+A leaderboard rank on a decoder is not one of the four reads above. Meta's NeuralBench (74 tasks, 60 models) scores decoding of recorded neural signal, and publishes no substrate state variable and no order parameter R, so a rank there is not a value on any of these thresholds and places no system on this scale. The delineation, with the counted read of the benchmark's own score definition and of the limitations its authors publish, is paper 06 in the [Universal Brain Model](https://github.com/aevov/universal-brain-model) repository: [NeuralBench scores decoding, not resonance](https://github.com/aevov/universal-brain-model/blob/main/papers/06-neuralbench-scores-decoding-not-resonance.md). Stated 11 December 2026, verifiable from commit `a1ab48a` pushed 2026-12-11T21:38:27Z.
+
 ---
 
 ## Architecture
